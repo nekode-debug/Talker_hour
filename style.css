@@ -32,7 +32,7 @@ body {
     justify-content: center;
     gap: 0px;
     opacity: 0; /* Start with the card hidden */
-    z-index: 2; /* Ensure the card is above the background image */
+    z-index: 0; /* Ensure the card is above the background image */
 }
 
 .background-image {
@@ -40,7 +40,7 @@ body {
     top: 0;
     left: 0;
     width: 150px;
-    z-index: 0;
+    z-index: 2;
 }
 
 .indicator {
@@ -100,4 +100,56 @@ button:hover {
 .star-image:hover {
     transform: scale(1.1);
     transition: transform 0.3s ease;
+}
+
+/* Media Queries for Responsiveness */
+
+@media (max-width: 768px) {
+  .card {
+    width: 90vw;
+    height: auto;
+    padding: 30px 20px;
+  }
+
+  .hour {
+    font-size: 100px;
+  }
+
+  .title {
+    font-size: 28px;
+  }
+
+  .background-image {
+    width: 90px;
+  }
+
+  .star-image {
+    height: 70px;
+    top: auto;
+    bottom: 20px;
+    right: 20px;
+  }
+
+  .indicator {
+    width: 180px;
+  }
+}
+
+@media (max-width: 480px) {
+  .hour {
+    font-size: 70px;
+  }
+
+  .title {
+    font-size: 22px;
+  }
+
+  p {
+    font-size: 14px;
+  }
+
+  button {
+    font-size: 36px;
+    padding: 12px;
+  }
 }
