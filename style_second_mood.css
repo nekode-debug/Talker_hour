@@ -32,7 +32,7 @@ body {
     justify-content: center;
     gap: 0px;
     opacity: 0; /* Start with the card hidden */
-    z-index: 2; /* Ensure the card is above the background image */
+    z-index: 0; /* Ensure the card is above the background image */
 }
 
 .background-image {
@@ -40,7 +40,7 @@ body {
     top: 0;
     left: 0;
     width: 80px;
-    z-index: 0;
+    z-index: 2;
 }
 
 .indicator {
