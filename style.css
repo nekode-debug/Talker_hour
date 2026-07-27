@@ -1,0 +1,103 @@
+* {
+    box-sizing: border-box;
+}
+body {
+    margin: 0;
+    padding: 30px;
+    background-color: #E36D9B;
+    
+}
+
+
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: calc(100vh - 60px);
+    background-color: #a9de74;
+    
+    
+}
+
+.card {
+    background-color: #10B183;
+    padding: 50px 50px;
+    border-radius: 10px;
+    text-align: center;
+    width: 800px; /* I had to give it aa width and a height */
+    height: 600px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 0px;
+    opacity: 0; /* Start with the card hidden */
+    z-index: 2; /* Ensure the card is above the background image */
+}
+
+.background-image {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 150px;
+    z-index: 0;
+}
+
+.indicator {
+    width: 270px;
+   
+}
+
+.title {
+    font-family: 'Special Elite', monospace;
+    font-size: 36px;
+    color: #E36D9B;
+}
+
+p {
+    font-family: 'Special Elite', monospace;
+    color: #2B4789;
+    margin:0;
+}
+
+.hour {
+    font-family: fredoka, sans-serif;
+    color: #E7DD6A;
+    font-size: 200px;
+    display: block;
+    font-weight: bold;
+    margin:0;
+    line-height: 1;
+    
+}
+
+button {
+    background-color: #E36D9B;
+    border: none;
+    padding: 20px;
+    cursor: pointer;
+    font-family: 'Special Elite', monospace;
+    color: #2B4789;
+    font-size: 60px;
+    border-radius: 15px;
+    
+}
+
+button:hover {
+    background-color: #2B4789;
+    color: #E36D9B;
+}
+
+.star-image {
+    position: fixed;
+    top: 570px;
+    right: 40px;
+    height: 120px;
+    cursor: pointer;
+    z-index: 1;
+}
+
+.star-image:hover {
+    transform: scale(1.1);
+    transition: transform 0.3s ease;
+}
